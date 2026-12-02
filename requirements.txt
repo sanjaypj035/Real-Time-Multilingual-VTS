@@ -1,0 +1,40 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Core FastAPI and web framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+websockets==12.0
+
+# Audio/Video processing
+ffmpeg-python==0.2.0
+soundfile==0.12.1
+numpy==1.26.4
+
+# Whisper models
+faster-whisper==1.0.3
+av==12.3.0
+
+# Translation
+deep-translator==1.11.4
+
+# YouTube download — keep this unpinned so Render always gets the latest
+yt-dlp
+
+# NLP utilities
+nltk==3.8.1
+
+# HTTP clients
+httpx==0.23.0
+aiohttp==3.9.1
+
+# System utilities
+psutil==5.9.7
+pydantic==2.5.3
+
+# ML/AI
+torch==2.1.2+cpu
+torchaudio==2.1.2+cpu
+
+# Additional dependencies
+python-dotenv==1.0.0
